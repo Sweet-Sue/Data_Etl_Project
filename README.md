@@ -1,4 +1,4 @@
-# 门店多平台经营数据分析与自动化报表系统
+# 多平台门店经营数据分析与自动化报表系统
 
 English: Multi-platform Store Operation Analytics and Automated Reporting System
 
