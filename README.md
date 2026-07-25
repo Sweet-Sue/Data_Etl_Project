@@ -39,7 +39,7 @@ English: Multi-platform Store Operation Analytics and Automated Reporting System
 ## 4. 技术栈
 
 - Python
-- Pandas
+- Pandas等
 - OpenPyXL
 - MySQL 8.4
 - SQL
